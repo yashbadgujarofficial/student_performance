@@ -1,0 +1,201 @@
+student_id,gender,study_time_hours,attendance_percent,sleep_hours,parental_education,internet_access,extracurricular_activities,part_time_job,previous_grade,final_exam_score,final_grade
+557,Female,4.5,87.7,7.6,,Yes,Yes,No,71.7,80.8,B
+958,Male,5.3,79.7,8.3,PhD,Yes,No,No,75.5,89.0,B
+578,Female,4.6,91.5,5.5,High School,Yes,Yes,No,68.2,95.5,A
+796,Male,5.6,81.4,7.4,Bachelors,Yes,Yes,No,78.5,100.0,A
+86,Male,0.5,78.9,9.6,Bachelors,Yes,Yes,Yes,70.0,63.9,D
+243,Female,3.6,85.7,6.3,High School,Yes,No,Yes,43.4,69.4,D
+699,Female,4.1,79.5,6.6,Masters,Yes,Yes,No,71.9,85.5,B
+160,Female,2.3,89.7,7.3,Masters,Yes,No,Yes,61.7,74.0,C
+525,Female,3.0,100.0,6.2,Masters,Yes,Yes,Yes,71.7,82.4,B
+36,Male,6.1,95.7,8.2,,Yes,Yes,Yes,78.5,92.9,A
+541,Male,2.7,59.7,6.7,Masters,No,No,Yes,84.5,75.6,C
+171,Female,2.8,94.1,3.6,Bachelors,Yes,Yes,No,84.3,92.9,A
+655,Female,6.0,78.1,7.5,Masters,No,No,No,70.5,89.9,B
+891,Male,7.0,91.8,8.2,Bachelors,Yes,Yes,Yes,64.9,100.0,A
+858,Male,2.0,69.4,8.1,PhD,Yes,Yes,No,73.8,78.8,C
+848,Female,7.4,93.9,9.1,High School,No,No,No,77.3,100.0,A
+945,Male,5.8,82.1,7.9,Bachelors,Yes,Yes,Yes,68.9,95.7,A
+734,Female,5.1,83.1,8.8,Masters,Yes,No,No,86.3,99.6,A
+96,Female,2.1,81.3,8.9,Bachelors,Yes,No,No,45.4,74.8,C
+564,Male,3.9,84.5,4.8,High School,No,No,Yes,84.3,78.7,C
+241,Female,2.0,80.5,8.5,High School,Yes,No,Yes,69.6,80.6,B
+743,Female,3.4,92.2,6.9,Bachelors,Yes,No,Yes,80.9,85.0,B
+575,Male,4.5,84.5,5.8,High School,Yes,Yes,No,77.6,84.9,B
+691,Female,1.2,91.2,7.7,,Yes,Yes,Yes,83.3,71.0,C
+461,Female,3.9,97.7,6.1,High School,Yes,Yes,Yes,77.1,98.2,A
+554,Female,2.7,86.0,6.3,High School,Yes,Yes,No,62.2,83.4,B
+889,Female,5.3,74.1,5.7,Bachelors,Yes,Yes,Yes,69.8,82.2,B
+207,Female,4.2,89.4,6.7,Bachelors,Yes,Yes,Yes,79.7,100.0,A
+393,Female,3.4,80.7,6.7,,No,No,No,75.2,72.1,C
+795,Male,3.8,83.1,8.0,High School,Yes,No,No,75.7,89.5,B
+398,Female,4.4,92.6,5.5,High School,No,Yes,No,56.4,81.2,B
+767,Male,2.5,85.2,3.3,Bachelors,Yes,No,No,60.1,83.9,B
+849,Male,2.3,72.9,5.3,Masters,Yes,No,No,76.9,80.8,B
+218,Male,5.5,77.0,5.4,High School,Yes,No,No,76.2,93.4,A
+5,Male,2.2,89.6,4.6,Bachelors,Yes,No,Yes,61.8,68.3,D
+769,Female,6.0,72.4,5.6,Bachelors,Yes,No,No,61.4,85.5,B
+643,Female,4.4,87.1,6.2,,Yes,Yes,No,68.0,90.5,A
+930,Male,1.5,89.2,7.3,High School,Yes,No,No,53.8,80.8,B
+613,Female,2.6,83.4,7.2,High School,Yes,Yes,Yes,70.4,70.0,C
+739,Male,6.0,85.2,6.6,Masters,Yes,Yes,No,72.2,93.1,A
+547,Male,1.3,80.3,5.7,Bachelors,No,Yes,No,79.6,71.1,C
+726,Male,3.8,83.4,6.5,High School,Yes,No,No,91.8,100.0,A
+684,Female,4.0,94.3,7.6,Masters,No,Yes,No,65.1,79.3,C
+99,Female,2.4,87.2,6.1,High School,Yes,Yes,Yes,62.9,65.2,D
+805,Female,3.7,69.0,6.3,High School,Yes,Yes,No,72.9,87.7,B
+728,Male,4.2,75.0,5.3,High School,Yes,Yes,No,77.8,88.0,B
+574,Female,4.2,87.2,5.5,High School,Yes,Yes,No,66.4,75.3,C
+407,Female,3.9,83.4,6.3,Bachelors,Yes,No,No,87.4,78.9,C
+503,Male,4.4,80.3,6.3,High School,No,Yes,No,76.0,93.3,A
+48,Male,4.6,79.2,6.6,,Yes,Yes,Yes,57.9,80.3,B
+33,Female,5.3,100.0,7.3,Masters,Yes,Yes,No,67.7,100.0,A
+780,Male,7.2,74.8,4.7,High School,Yes,Yes,No,58.3,89.9,B
+840,Male,3.3,98.2,5.6,PhD,Yes,No,Yes,63.9,82.9,B
+201,Male,2.8,86.8,5.2,High School,Yes,No,Yes,90.2,94.6,A
+135,Male,1.0,97.2,7.0,High School,Yes,Yes,No,61.4,80.8,B
+28,Female,5.4,100.0,5.7,High School,No,No,No,83.3,97.4,A
+881,Male,3.3,67.2,5.7,Bachelors,Yes,Yes,No,82.6,81.4,B
+231,Female,3.7,88.0,5.9,PhD,Yes,Yes,No,79.8,98.3,A
+490,Male,6.2,99.0,5.7,High School,Yes,Yes,No,70.7,100.0,A
+773,Male,5.0,97.8,8.4,Bachelors,Yes,No,No,64.5,91.3,A
+379,Female,5.2,82.5,7.1,Masters,Yes,Yes,No,59.7,93.3,A
+289,Male,1.4,100.0,5.6,,No,Yes,No,70.0,72.3,C
+419,Female,2.8,67.0,6.7,Masters,Yes,No,No,65.6,79.2,C
+675,Female,4.7,93.5,7.2,Bachelors,Yes,Yes,No,49.1,83.8,B
+392,Male,3.1,84.6,6.5,High School,Yes,Yes,No,62.4,87.3,B
+593,Male,1.1,77.3,7.5,Masters,Yes,Yes,No,64.3,73.2,C
+499,Male,4.5,84.7,3.5,Bachelors,No,No,Yes,56.1,61.8,D
+139,Male,2.4,81.3,7.9,High School,Yes,Yes,No,74.6,82.6,B
+63,Male,2.7,97.4,5.9,Bachelors,Yes,Yes,No,87.6,87.8,B
+472,Female,4.2,82.5,6.5,,No,Yes,Yes,48.7,68.0,D
+648,Male,4.5,90.1,5.6,Bachelors,Yes,No,No,58.4,94.0,A
+129,Female,2.6,84.2,6.6,High School,Yes,No,Yes,68.7,81.1,B
+977,Female,3.7,69.8,4.6,High School,No,Yes,No,72.5,80.9,B
+521,Female,1.5,69.3,6.3,High School,Yes,No,Yes,81.6,64.7,D
+839,Female,3.2,78.5,7.1,High School,Yes,Yes,No,54.6,86.0,B
+963,Female,1.4,91.9,7.6,Masters,Yes,Yes,Yes,62.8,73.0,C
+65,Male,3.4,88.1,5.7,Bachelors,Yes,No,Yes,47.9,80.8,B
+813,Male,3.8,78.6,6.4,Bachelors,Yes,No,No,80.2,100.0,A
+15,Female,1.1,74.5,5.9,Masters,Yes,Yes,Yes,71.0,73.9,C
+157,Male,4.3,100.0,6.5,High School,Yes,No,No,63.8,87.7,B
+41,Male,2.1,100.0,7.5,High School,Yes,Yes,Yes,68.4,75.3,C
+493,Male,3.5,68.2,7.2,Bachelors,Yes,Yes,No,63.3,66.7,D
+380,Male,2.4,76.6,7.8,Masters,Yes,Yes,No,59.3,79.4,C
+188,Male,3.2,71.4,6.7,Bachelors,Yes,Yes,Yes,69.0,83.1,B
+764,Female,2.2,68.6,5.7,High School,Yes,Yes,No,58.3,81.2,B
+217,Female,4.8,78.5,6.0,Masters,Yes,No,No,58.5,91.2,A
+792,Female,3.4,86.8,6.2,High School,No,No,Yes,68.6,67.6,D
+53,Male,0.9,89.9,6.3,Masters,Yes,No,No,66.8,72.6,C
+879,Male,3.8,91.8,7.6,High School,Yes,Yes,No,47.5,77.6,C
+338,Male,4.6,91.2,8.6,Bachelors,Yes,No,No,60.3,94.9,A
+749,Male,3.1,81.5,6.8,Masters,Yes,Yes,No,69.0,77.0,C
+720,Female,1.9,100.0,7.2,Bachelors,Yes,Yes,Yes,52.3,78.2,C
+725,Male,3.2,79.6,5.4,High School,Yes,Yes,No,78.6,84.9,B
+296,Female,1.8,84.8,6.4,,Yes,Yes,No,62.8,81.6,B
+702,Female,3.9,83.5,8.3,Bachelors,Yes,Yes,Yes,90.3,82.8,B
+252,Male,3.6,89.2,7.9,Bachelors,Yes,No,Yes,70.1,91.0,A
+727,Male,4.8,85.4,6.4,High School,Yes,Yes,No,69.0,97.5,A
+462,Male,7.2,76.3,5.8,Bachelors,Yes,No,No,81.5,100.0,A
+456,Male,4.5,66.2,5.0,High School,Yes,No,No,63.3,72.7,C
+997,Male,6.7,88.4,7.1,,No,Yes,No,82.2,99.5,A
+816,Male,2.9,83.1,7.3,High School,Yes,Yes,No,57.8,80.0,B
+863,Female,3.9,83.1,7.1,,Yes,No,Yes,54.3,86.3,B
+270,Male,3.6,82.0,7.8,,Yes,No,No,84.8,80.2,B
+202,Female,2.2,81.3,6.6,Masters,Yes,Yes,No,59.4,75.5,C
+162,Male,3.2,88.0,6.1,Bachelors,Yes,No,No,61.6,76.6,C
+556,Female,4.8,81.1,6.2,Bachelors,Yes,Yes,No,44.7,80.7,B
+730,Female,4.0,79.9,7.1,PhD,Yes,No,No,99.4,98.9,A
+402,Female,4.2,77.5,5.2,Bachelors,Yes,Yes,No,80.2,96.4,A
+703,Male,3.1,80.5,4.5,High School,Yes,Yes,Yes,72.9,65.4,D
+477,Male,5.8,92.9,5.5,PhD,Yes,No,Yes,89.3,100.0,A
+822,Female,2.5,88.6,7.8,PhD,Yes,No,No,71.5,79.9,C
+772,Male,6.9,81.8,6.9,,Yes,Yes,Yes,63.8,91.6,A
+106,Female,5.7,100.0,6.0,Masters,Yes,Yes,Yes,65.3,92.5,A
+566,Female,4.0,97.6,7.7,High School,Yes,Yes,No,49.4,100.0,A
+390,Male,1.1,71.8,6.5,Bachelors,Yes,Yes,Yes,69.6,69.5,D
+2,Female,6.3,100.0,5.7,High School,Yes,Yes,Yes,75.5,100.0,A
+938,Male,4.2,100.0,7.1,PhD,No,Yes,Yes,65.6,93.1,A
+983,Female,2.8,73.8,7.3,High School,Yes,No,Yes,72.6,77.7,C
+562,Male,2.5,84.7,3.2,Bachelors,No,No,No,90.1,83.9,B
+81,Male,4.4,100.0,5.9,High School,Yes,No,No,78.2,97.6,A
+206,Male,2.8,55.8,6.3,Bachelors,Yes,Yes,Yes,76.1,61.1,D
+35,Female,6.6,90.4,8.1,Masters,Yes,Yes,Yes,69.7,100.0,A
+776,Male,6.9,87.5,7.3,High School,Yes,No,Yes,33.5,88.6,B
+509,Female,5.6,84.1,7.4,High School,No,Yes,Yes,42.6,76.1,C
+428,Female,3.8,94.0,6.4,,Yes,Yes,No,91.7,100.0,A
+455,Male,3.4,83.7,7.2,High School,Yes,Yes,No,55.0,80.7,B
+367,Female,2.0,78.5,6.2,Masters,Yes,Yes,No,61.4,80.5,B
+92,Female,4.0,89.2,8.5,High School,Yes,Yes,Yes,72.3,86.3,B
+340,Female,3.2,95.9,6.8,Bachelors,Yes,No,No,54.1,85.1,B
+898,Female,4.9,75.2,7.9,Bachelors,Yes,Yes,No,55.9,78.8,C
+565,Female,3.1,67.3,8.2,Bachelors,Yes,Yes,No,78.1,82.8,B
+346,Male,2.0,81.5,8.8,,Yes,Yes,Yes,59.2,70.6,C
+777,Male,1.4,90.0,6.2,Bachelors,Yes,Yes,No,82.3,73.6,C
+242,Male,3.3,97.8,7.6,High School,Yes,No,Yes,70.4,85.1,B
+14,Male,5.4,78.4,6.9,Bachelors,No,No,No,67.9,93.3,A
+316,Female,5.1,89.9,8.1,PhD,Yes,Yes,No,75.2,100.0,A
+601,Male,5.8,92.3,6.7,High School,Yes,Yes,Yes,69.1,93.4,A
+388,Male,5.0,86.9,4.9,,Yes,Yes,No,100.0,100.0,A
+274,Female,3.3,96.4,7.5,High School,Yes,No,No,90.1,97.8,A
+167,Female,5.3,76.2,9.0,Masters,Yes,No,No,82.0,100.0,A
+841,Male,3.6,99.2,5.8,Bachelors,Yes,Yes,No,72.5,88.6,B
+993,Female,2.6,80.9,7.4,High School,Yes,Yes,No,72.1,78.8,C
+647,Male,4.1,89.8,7.3,,Yes,Yes,No,84.2,100.0,A
+819,Female,3.6,75.4,5.7,Masters,Yes,No,No,59.2,79.6,C
+485,Male,3.2,73.9,6.0,High School,Yes,Yes,No,66.3,75.7,C
+981,Female,3.5,79.6,6.2,High School,Yes,Yes,No,90.9,91.4,A
+505,Male,4.7,90.5,7.0,High School,Yes,Yes,No,89.3,99.0,A
+832,Male,3.9,84.3,6.2,,Yes,Yes,No,78.0,91.2,A
+244,Male,5.1,93.5,6.2,High School,Yes,Yes,No,56.0,92.2,A
+567,Female,1.6,75.9,7.4,High School,Yes,No,No,100.0,92.6,A
+876,Male,3.6,89.0,6.9,,Yes,Yes,No,90.0,81.4,B
+563,Male,3.4,96.3,6.6,Masters,No,No,No,52.5,75.3,C
+687,Female,3.6,85.9,7.0,High School,Yes,No,No,62.9,91.7,A
+190,Female,0.5,84.6,5.5,Bachelors,Yes,Yes,No,80.3,67.2,D
+783,Female,4.4,82.7,6.7,Bachelors,Yes,No,No,72.7,90.3,A
+700,Male,4.1,72.8,7.2,Masters,Yes,Yes,No,77.9,92.1,A
+476,Female,1.2,93.1,7.4,,Yes,No,No,79.3,85.0,B
+682,Male,5.2,83.7,6.8,PhD,Yes,No,No,65.5,93.9,A
+511,Male,3.2,82.4,4.3,High School,Yes,Yes,Yes,79.2,79.9,C
+59,Male,1.5,89.0,6.2,Masters,Yes,No,No,59.4,74.5,C
+475,Male,3.8,83.7,6.2,Bachelors,No,No,No,78.5,90.9,A
+561,Female,1.2,88.8,6.9,,Yes,Yes,No,64.3,68.2,D
+857,Male,2.6,100.0,4.8,Bachelors,Yes,No,No,66.2,91.7,A
+748,Male,4.2,90.9,8.6,,No,Yes,No,69.2,92.4,A
+253,Female,1.6,100.0,5.6,High School,No,No,No,70.7,75.8,C
+22,Male,3.3,100.0,7.8,,Yes,Yes,No,83.9,100.0,A
+314,Male,3.2,86.8,8.4,Bachelors,Yes,No,No,59.8,79.4,C
+460,Male,4.2,74.7,5.5,Masters,Yes,Yes,No,69.3,86.8,B
+161,Male,4.4,75.0,5.1,Bachelors,Yes,No,No,75.7,87.9,B
+277,Male,3.5,63.8,7.5,High School,Yes,No,No,59.1,76.3,C
+956,Male,3.5,89.2,6.5,Bachelors,Yes,Yes,No,62.5,88.3,B
+192,Male,4.7,96.6,8.0,Bachelors,Yes,Yes,Yes,83.0,100.0,A
+386,Female,2.7,100.0,5.9,PhD,Yes,No,No,54.6,79.1,C
+806,Female,1.5,89.6,7.7,Bachelors,Yes,No,No,73.6,82.1,B
+414,Male,3.5,85.2,7.2,Bachelors,Yes,Yes,No,81.5,93.5,A
+492,Male,3.8,82.9,6.0,High School,Yes,Yes,Yes,50.5,71.1,C
+344,Female,2.3,100.0,6.2,PhD,Yes,Yes,No,64.5,77.2,C
+770,Male,5.0,78.8,4.8,High School,Yes,No,No,83.5,98.4,A
+309,Female,4.4,86.3,7.2,Bachelors,Yes,No,No,63.1,85.2,B
+662,Male,1.1,84.9,6.4,High School,Yes,Yes,Yes,70.4,69.0,D
+131,Female,4.3,100.0,6.9,High School,Yes,No,Yes,80.0,100.0,A
+664,Female,5.6,86.6,8.2,Masters,Yes,Yes,Yes,81.9,99.7,A
+872,Female,4.1,80.8,5.9,High School,Yes,Yes,Yes,76.9,92.6,A
+100,Male,1.4,94.3,7.8,High School,No,No,No,75.3,79.2,C
+373,Female,2.2,100.0,5.4,Bachelors,Yes,Yes,No,75.1,87.8,B
+88,Male,5.6,85.1,5.1,Masters,Yes,No,No,98.4,100.0,A
+459,Male,3.7,86.6,7.1,Bachelors,No,No,No,69.7,83.3,B
+331,Male,3.7,88.3,7.6,PhD,Yes,Yes,No,60.1,97.0,A
+215,Male,4.6,83.2,4.5,Bachelors,Yes,Yes,No,58.0,84.7,B
+467,Female,2.5,73.1,5.5,High School,Yes,No,Yes,79.2,77.1,C
+122,Male,2.2,94.6,8.3,High School,Yes,Yes,No,65.9,81.0,B
+615,Female,5.6,78.2,4.5,,Yes,Yes,Yes,73.7,95.0,A
+21,Female,1.9,70.8,5.2,High School,Yes,Yes,No,69.8,73.5,C
+701,Female,5.0,79.9,6.7,,Yes,No,No,57.5,84.5,B
+72,Female,1.9,88.8,7.1,Bachelors,Yes,Yes,No,70.7,77.4,C
+107,Female,3.6,79.4,6.2,High School,Yes,Yes,Yes,74.6,75.7,C
+271,Female,3.5,86.7,5.5,Masters,Yes,Yes,No,58.6,75.1,C
+861,Female,3.6,76.0,7.3,High School,Yes,No,No,85.4,91.1,A
+436,Female,5.6,85.8,7.8,High School,Yes,Yes,Yes,76.4,93.4,A
+103,Female,6.0,69.7,6.8,Bachelors,No,No,No,65.3,89.5,B
