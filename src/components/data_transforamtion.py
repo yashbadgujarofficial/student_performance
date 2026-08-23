@@ -23,14 +23,14 @@ class DataTransformation:
     
     def get_datatransformation_object(self):
         try:
-            Categorical_col = {
+            Categorical_col = [
                 'gender', 'internet_access',
                 'extracurricular_activities', 'part_time_job',
-            }
-            numerical_col ={
+            ]
+            numerical_col = [
                 'study_time_hours', 'attendance_percent', 'sleep_hours',
                 'previous_grade',
-            }
+            ]
             
             num_pipline = Pipeline(
                 steps=[
@@ -40,13 +40,13 @@ class DataTransformation:
             )
             
             col_pipline = Pipeline(steps=[
-                ('inputer',SimpleImputer('most_frequent')),
+                ('inputer',SimpleImputer(strategy='most_frequent')),
                 ('encoder', OneHotEncoder(handle_unknown='ignore'))
             ])
             
             preprocessor = ColumnTransformer([
                 ('num_pipeline',num_pipline,numerical_col),
-                ('col_pipeline',col_pipline,col_pipline)
+                ('col_pipeline',col_pipline,Categorical_col),
             ])
             
             return preprocessor
@@ -83,14 +83,21 @@ class DataTransformation:
             input_feature_train_df = train_df.drop(columns=drop_column)
             target_feature_train_df = train_df[target_column_name]
             
+            
             input_feature_test_df = test_df.drop(columns=drop_column)
             target_feature_test_df = test_df[target_column_name]
+
+            logging.info('data Conver to feature and target')
             
             input_feature_train_arr = preprocessing_obj.fit_transform(input_feature_train_df)
             input_feature_test_arr = preprocessing_obj.transform(input_feature_test_df)
             
-            train_arr = np.c_(input_feature_train_arr,np.array(target_feature_train_df))
-            test_arr = np.c_(input_feature_test_arr,np.array(target_feature_test_df))
+            logging.info('data preprocessing completed')
+            
+            train_arr = np.c_[input_feature_train_arr,np.array(target_feature_train_df)]
+            test_arr = np.c_[input_feature_test_arr,np.array(target_feature_test_df)]
+            
+            logging.info('data concate back to normal')
             
             save_object(
                 file_path=self.data_transformation_config.preprocessor_obj_file_path,
@@ -107,6 +114,7 @@ class DataTransformation:
             )
             
         except Exception as e:
-            CustomException(e,sys)
+            logging.error(str(e))
+            raise CustomException(e,sys)
         
         

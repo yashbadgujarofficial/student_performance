@@ -1,6 +1,7 @@
 import sys
 import os
 import pandas as pd
+from src.components.model_trainer import ModelTrainer
 from src.exception_handling import CustomException
 from src.logger import logging
 from dataclasses import dataclass
@@ -41,10 +42,13 @@ class DataIngestion:
             )
             
         except Exception as e:
+            logging.error(str(e))
             raise CustomException(e,sys)
         
 if __name__ == "__main__":
     obj = DataIngestion()
     train_data,test_data = obj.initiate_data_ingestion()
     data_transfromation = DataTransformation()
-    data = data_transfromation.initate_data_transformation(train_data,test_data)
+    train_array,test_array,_ = data_transfromation.initate_data_transformation(train_data,test_data)
+    model_traineer = ModelTrainer()
+    print(model_traineer.initiate_model_trainer(train_array,test_array,))
