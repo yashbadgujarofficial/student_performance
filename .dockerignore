@@ -1,0 +1,135 @@
+# ============================================================================
+# .dockerignore - Files to Exclude from Docker Build Context
+# ============================================================================
+# This file specifies which files and directories should be excluded when
+# building a Docker image. Similar to .gitignore but for Docker.
+#
+# Benefits:
+# - Reduces build context size
+# - Faster image building
+# - Excludes unnecessary files from the image
+# - Improves build efficiency
+# ============================================================================
+
+# Version Control
+# ============================================================================
+.git
+.gitignore
+.gitattributes
+
+# Development Environments
+# ============================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.env.local
+.env.*.local
+
+# Virtual Environments
+# ============================================================================
+venv/
+env/
+ENV/
+student_performance_venv/
+*.venv
+
+# Python Files
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# IDE and Editor Files
+# ============================================================================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.VS_Code/
+
+# OS Files
+# ============================================================================
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+
+# Documentation
+# ============================================================================
+docs/_build/
+*.md
+!README.md
+
+# Testing
+# ============================================================================
+.pytest_cache/
+.coverage
+coverage.xml
+*.cover
+
+# Node modules (if frontend tools are used)
+# ============================================================================
+node_modules/
+npm-debug.log
+
+# Docker Files (not needed in image)
+# ============================================================================
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# CI/CD
+# ============================================================================
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# Jupyter Notebooks and Cache
+# ============================================================================
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs (exclude large log files)
+# ============================================================================
+logs/
+*.log
+
+# Temporary Files
+# ============================================================================
+*.tmp
+*.temp
+/tmp/
+/temp/
+
+# Development only files
+# ============================================================================
+.env
+.env.development
+.env.staging
+.env.test
+
+# Large data files (if not needed in production)
+# ============================================================================
+# *.csv    # Uncomment if CSVs are not needed in container
+
+# Root level specific files
+# ============================================================================
+.editorconfig
+CHANGELOG.md
+LICENSE
+setup.py

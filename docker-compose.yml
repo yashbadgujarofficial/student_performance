@@ -1,0 +1,210 @@
+# ============================================================================
+# docker-compose.yml - Container Orchestration Configuration
+# ============================================================================
+# This file defines how to run the Student Performance Prediction application
+# using Docker Compose. Docker Compose allows you to define and run
+# multi-container Docker applications.
+#
+# Usage:
+#   Start:    docker-compose up
+#   Stop:     docker-compose down
+#   Build:    docker-compose build
+#   Rebuild:  docker-compose build --no-cache
+#
+# ============================================================================
+
+# Docker Compose Version
+# Specifies which Docker Compose file format version to use
+version: '3.8'
+
+# ============================================================================
+# SERVICES
+# ============================================================================
+services:
+  # ==========================================================================
+  # Flask Application Service
+  # ==========================================================================
+  app:
+    # Container Name
+    # Used to identify the container
+    container_name: student-performance-app
+    
+    # Build Configuration
+    # Tells Docker Compose where to find the Dockerfile
+    build:
+      # Build context (directory containing Dockerfile)
+      context: .
+      
+      # Dockerfile location relative to context
+      dockerfile: Dockerfile
+    
+    # Image Name and Tag
+    # Name for the built image
+    image: student-performance:latest
+    
+    # Container Restart Policy
+    # Automatically restart container if it exits
+    # Options: no, always, on-failure, unless-stopped
+    restart: unless-stopped
+    
+    # Port Mapping
+    # Maps container port 5000 to host port 5000
+    # Format: "HOST_PORT:CONTAINER_PORT"
+    ports:
+      - "5000:5000"
+    
+    # Volume Mounts
+    # Mounts directories for data persistence
+    # Format: "HOST_PATH:CONTAINER_PATH"
+    volumes:
+      # Mount current directory for live development (optional)
+      # Uncomment to enable hot-reload during development
+      # - .:/app
+      
+      # Mount logs directory for persistence
+      - ./logs:/app/logs
+      
+      # Mount artifacts directory for model persistence
+      - ./artifacts:/app/artifacts
+    
+    # Environment Variables
+    # Configuration values for the application
+    environment:
+      # Flask Configuration
+      FLASK_APP: application.py
+      FLASK_ENV: production
+      FLASK_DEBUG: "False"
+      
+      # Python Configuration
+      PYTHONUNBUFFERED: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    
+    # Resource Limits
+    # Limit CPU and memory usage
+    deploy:
+      resources:
+        limits:
+          # Maximum 1 CPU core
+          cpus: '1'
+          # Maximum 512 MB RAM
+          memory: 512M
+        reservations:
+          # Minimum 256 MB RAM
+          memory: 256M
+    
+    # Health Check
+    # Monitors the health of the container
+    healthcheck:
+      # Test command to check if service is healthy
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:5000').read()"]
+      
+      # How often to run the health check (in seconds)
+      interval: 30s
+      
+      # How long to wait for test to complete (in seconds)
+      timeout: 10s
+      
+      # Grace period before health checks start (in seconds)
+      start_period: 5s
+      
+      # Number of failed checks before container is marked unhealthy
+      retries: 3
+    
+    # Logging Configuration
+    # Configure how container logs are handled
+    logging:
+      driver: "json-file"
+      options:
+        # Keep logs to maximum 10MB
+        max-size: "10m"
+        # Keep maximum 3 log files
+        max-file: "3"
+
+# ============================================================================
+# OPTIONAL: Development Services (Commented Out)
+# ============================================================================
+# Uncomment below if you want to add services like databases or caching
+
+# ============================================================================
+# VOLUMES
+# ============================================================================
+# Define named volumes that can be reused across services
+volumes:
+  # Named volume for logs persistence (optional)
+  logs-volume:
+    driver: local
+  
+  # Named volume for artifacts persistence (optional)
+  artifacts-volume:
+    driver: local
+
+# ============================================================================
+# NETWORKS
+# ============================================================================
+# Define custom networks for service communication
+networks:
+  # Default network created by Docker Compose
+  # Services communicate using service names as hostnames
+  default:
+    name: student-performance-network
+    driver: bridge
+
+# ============================================================================
+# CONFIGURATION NOTES
+# ============================================================================
+#
+# 1. Port Mapping:
+#    - Container port 5000 is mapped to host port 5000
+#    - Access application at http://localhost:5000
+#
+# 2. Volume Mounting:
+#    - logs/ directory: Persistent storage for application logs
+#    - artifacts/ directory: Persistent storage for ML models
+#    - Volumes survive container restarts
+#
+# 3. Environment Variables:
+#    - FLASK_ENV=production: Disables debug mode
+#    - PYTHONUNBUFFERED=1: Real-time output to logs
+#
+# 4. Resource Limits:
+#    - CPU: Limited to 1 core (adjust as needed)
+#    - Memory: Limited to 512MB (increase for large datasets)
+#
+# 5. Health Checks:
+#    - Automatic health monitoring
+#    - Container automatically restarts if unhealthy
+#    - Check status: docker-compose ps
+#
+# 6. Logging:
+#    - Logs limited to 10MB per file (prevents disk space issues)
+#    - Last 3 log files are kept
+#
+# ============================================================================
+# COMMON COMMANDS
+# ============================================================================
+#
+# Start services:
+#   docker-compose up
+#
+# Start services in background:
+#   docker-compose up -d
+#
+# Stop services:
+#   docker-compose down
+#
+# View logs:
+#   docker-compose logs -f app
+#
+# Rebuild image:
+#   docker-compose build --no-cache
+#
+# Execute command in running container:
+#   docker-compose exec app python application.py
+#
+# View container status:
+#   docker-compose ps
+#
+# Remove all services and volumes:
+#   docker-compose down -v
+#
+# ============================================================================

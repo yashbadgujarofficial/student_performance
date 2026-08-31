@@ -6,4 +6,9 @@ scikit-learn
 catboost
 xgboost
 dill
+flask
+werkzeug
+streamlit
+streamlit-option-menu
+plotly
 # -e .
